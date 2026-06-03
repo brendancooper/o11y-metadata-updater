@@ -1,0 +1,4 @@
+<nav>
+    <view name="o11y_updater_setup" default="true" />
+    <view name="search" />
+</nav>

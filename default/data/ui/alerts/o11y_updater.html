@@ -1,0 +1,14 @@
+<form class="form-horizontal form-complex">
+    <splunk-control-group label="Organisation Credential">
+        <splunk-search-dropdown name="action.o11y_updater.param.orgCred"
+            search="| rest /servicesNS/nobody/o11y-metadata-updater/storage/passwords splunk_server=local | fields title"
+            value-field="title" label-field="title">
+        </splunk-search-dropdown> 
+    </splunk-control-group>
+    <br clear="both" />
+    <splunk-control-group label="Matching Field">
+        <splunk-text-input name="action.o11y_updater.param.matchField" id="matchField">
+        </splunk-text-input>
+    </splunk-control-group>>
+
+</form>
